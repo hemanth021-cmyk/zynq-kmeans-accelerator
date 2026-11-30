@@ -1,1 +1,86 @@
+# =============================================================================
+# Git Ignore for Zynq-7000 FPGA & Bare-Metal K-Means Acceleration Project
+# =============================================================================
+
+# --- Python & Virtual Environments ---
 venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# --- IDE & Editor Artifacts ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+_ide/
+
+# --- Vivado, Vitis & HLS Generated / Temporary Files ---
+*.log
+*.jou
+*.str
+*.dcp
+*.rpt
+*.pb
+*.wdb
+*.vcd
+*.wcfg
+*.backup.log
+*.backup.jou
+
+# Vivado project caches, runs, and generated IP simulation artifacts
+vivado_prj/
+.Xil/
+xlicdiag.rpt
+
+# HLS compilation temporary caches & generated objects
+hls/kmeans_hls_build/solution1/solution1.log
+hls/kmeans_hls_build/solution1/.autopilot/
+hls/kmeans_hls_build/solution1/sim/
+hls/kmeans_hls_build/solution1/syn/report/
+hls/kmeans_hls_build/solution1/impl/verilog/
+hls/kmeans_hls_build/solution1/impl/vhdl/
+hls/kmeans_hls_build/solution1/impl/ip/*.log
+hls/kmeans_hls_build/solution1/impl/ip/*.jou
+
+# Vitis Platform intermediate caches
+zynq_kmeans_platform/*/
+!zynq_kmeans_platform/hw/
+!zynq_kmeans_platform/ps7_cortexa9_0/
+zynq_kmeans_platform/zynq_fsbl/build/
+zynq_kmeans_platform/export/
+export/
+
+# Application binaries & builds
+kmeans_app/build/
+kmeans_app/.project
+kmeans_app/.cproject
+kmeans_app/.settings
+
+# Logs directory
+logs/
+
+# Scratch & Downgrade work
+4gb_downgrade/
+scratch/
+
+# Operating System Files
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+kmeans_app/.cache/
+implemetationplan.md
+
+# --- Security & Secrets ---
+*.lic
+*.key
+*.pem
+*.token
+*.env
+*.env.*

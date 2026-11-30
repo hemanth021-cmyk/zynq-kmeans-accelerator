@@ -1,0 +1,6 @@
+the_ROM_image:
+{
+    [bootloader] zynq_fsbl.elf
+    system_wrapper.bit
+    kmeans_app.elf
+}

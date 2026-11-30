@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/KMeans_Project/kmeans_app/build",
+  "command": "C:\\AMDDesignTools\\2026.1\\Vitis\\gnu\\aarch32\\nt\\gcc-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe -IC:/KMeans_Project/kmeans_app/src -isystem C:/KMeans_Project/zynq_kmeans_platform/export/zynq_kmeans_platform/sw/standalone_ps7_cortexa9_0/include -isystem C:/AMDDesignTools/2026.1/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/13.4.0/include -isystem C:/AMDDesignTools/2026.1/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/13.4.0/include-fixed -isystem C:/AMDDesignTools/2026.1/Vitis/gnu/aarch32/nt/gcc-arm-none-eabi/aarch32-xilinx-eabi/usr/include  -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=C:/KMeans_Project/zynq_kmeans_platform/export/zynq_kmeans_platform/sw/standalone_ps7_cortexa9_0/Xilinx.spec -IC:/KMeans_Project/zynq_kmeans_platform/export/zynq_kmeans_platform/sw/standalone_ps7_cortexa9_0/include -Wall -Wextra      -O0  -g3     -U__clang__ -o CMakeFiles\\kmeans_app.elf.dir\\C_\\KMeans_Project\\kmeans_app\\main.c.obj -c C:\\KMeans_Project\\kmeans_app\\main.c",
+  "file": "C:\\KMeans_Project\\kmeans_app\\main.c",
+  "output": "CMakeFiles\\kmeans_app.elf.dir\\C_\\KMeans_Project\\kmeans_app\\main.c.obj"
+}
+]
